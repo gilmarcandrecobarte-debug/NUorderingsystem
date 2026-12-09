@@ -4,7 +4,7 @@
     <selectionStates>
       <SelectionState runConfigName="app">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-12-02T03:10:32.192069200Z">
+        <DropdownSelection timestamp="2026-12-09T02:16:20.226101400Z">
           <Target type="DEFAULT_BOOT">
             <handle>
               <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\NU\.android\avd\Gilmarc_Phone.avd" />
